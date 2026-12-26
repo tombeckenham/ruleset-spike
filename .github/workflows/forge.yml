@@ -1,0 +1,8 @@
+name: forge
+on: pull_request
+jobs:
+  forge:
+    name: source/merge
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
